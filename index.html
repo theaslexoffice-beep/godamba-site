@@ -20,14 +20,16 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <div class="ticker">
-  <span>GODAMBA</span><i>&bull;</i><span>The Festival Edit</span><i>&bull;</i><span>16&ndash;18 October 2026</span><i>&bull;</i><span>Bilaspur</span>
+  <div class="ticker__in">
+    <span>GODAMBA</span><i></i><span>The Festival Edit</span><i></i><span>16&ndash;18 October 2026</span><i></i><span>Bilaspur</span>
+  </div>
 </div>
 
 <!-- ─────────────── HERO ─────────────── -->
@@ -37,75 +39,103 @@
       <img class="hero__logo" src="assets/logo.png" alt="GODAMBA" width="640" height="598">
       <p class="eyebrow">The Festival Edit</p>
       <h1>Coming soon<br><em>to Bilaspur.</em></h1>
-      <div class="rule"></div>
+      <div class="rule rule--left"></div>
       <p class="lede">
         A curated festive pr&ecirc;t experience &mdash; many designers,
         one immersive world, thoughtfully assembled.
       </p>
-      <p class="meta">16&ndash;18 October 2026 &nbsp;&middot;&nbsp; Bilaspur, Chhattisgarh</p>
+      <p class="meta">16&ndash;18 October 2026 <i></i> Bilaspur, Chhattisgarh</p>
       <div class="cta-row">
         <a class="btn btn--solid" href="#designers">For designers</a>
         <a class="btn btn--ghost" href="#invite">Request an invitation</a>
       </div>
     </div>
   </div>
-  <div class="hero__image" role="img" aria-label="Festive occasionwear displayed in a gardenia-filled conservatory"></div>
+  <div class="hero__image">
+    <div class="hero__img" role="img" aria-label="Festive occasionwear displayed in a gardenia-filled conservatory"></div>
+  </div>
 </header>
 
-<!-- ─────────────── IDEA ─────────────── -->
+<!-- ─────────────── THE BRAND ─────────────── -->
 <section class="section section--cream" id="idea">
   <div class="wrap">
-    <p class="eyebrow reveal">The brand</p>
-    <h2 class="reveal">A new way to discover festive fashion.</h2>
-    <p class="sub reveal">
-      GODAMBA is built as a curator and a host &mdash; not as a conventional stall-based exhibition.
-    </p>
-    <div class="rule rule--left reveal"></div>
 
-    <div class="idea">
-      <figure class="quote reveal">
+    <div class="lead reveal">
+      <p class="eyebrow">The brand</p>
+      <h2>A new way to discover<br class="br-wide"> festive fashion.</h2>
+      <p class="sub">
+        GODAMBA is built as a curator and a host &mdash; not as a conventional stall-based exhibition.
+      </p>
+    </div>
+
+    <div class="editorial">
+      <figure class="editorial__fig reveal">
+        <img src="assets/portrait.jpg" alt="The GODAMBA muse" loading="lazy" width="760" height="1006">
+      </figure>
+
+      <div class="editorial__text reveal">
         <blockquote>
-          &ldquo;Not simply to find another outfit.<br class="br-wide">
-          To discover what feels like <em>you</em>.&rdquo;
+          Not simply to find another outfit.<br class="br-wide">
+          To discover what feels like <em>you</em>.
         </blockquote>
-        <figcaption>
+        <div class="rule rule--left"></div>
+        <p>
           The inaugural edition brings together designer festive pr&ecirc;t and occasionwear inside a
           gardenia-inspired environment designed for slower discovery, styling conversation
           and meaningful purchase.
-        </figcaption>
-      </figure>
-
-      <aside class="pillars reveal">
-        <p class="eyebrow eyebrow--dark">The idea</p>
-        <ul>
-          <li>Curation</li>
-          <li>Discovery</li>
-          <li>Experience</li>
-          <li>Craft</li>
-        </ul>
-        <p class="pillars__note">One cohesive world. Distinct designer points of view.</p>
-      </aside>
+        </p>
+      </div>
     </div>
+
+    <ul class="pillars reveal">
+      <li><span class="pillars__num">I</span><span class="pillars__name">Curation</span></li>
+      <li><span class="pillars__num">II</span><span class="pillars__name">Discovery</span></li>
+      <li><span class="pillars__num">III</span><span class="pillars__name">Experience</span></li>
+      <li><span class="pillars__num">IV</span><span class="pillars__name">Craft</span></li>
+    </ul>
+    <p class="pillars__note reveal">One cohesive world. Distinct designer points of view.</p>
+
   </div>
 </section>
 
 <!-- ─────────────── THE WORLD ─────────────── -->
 <section class="section section--dark" id="world">
   <div class="wrap">
-    <p class="eyebrow reveal">The experience</p>
-    <h2 class="reveal">Step inside the World of <em>GODAMBA</em>.</h2>
-    <p class="sub reveal">
-      Gardenia-inspired display zones, warm light, antique-gold racks and room to breathe &mdash;
-      an environment where every garment feels discovered, not merely displayed.
-    </p>
+
+    <div class="lead lead--center reveal">
+      <p class="eyebrow">The experience</p>
+      <h2>Step inside the World of <em>GODAMBA</em>.</h2>
+      <p class="sub">
+        Gardenia-inspired display zones, warm light, antique-gold racks and room to breathe &mdash;
+        an environment where every garment feels discovered, not merely displayed.
+      </p>
+    </div>
 
     <div class="gallery">
-      <figure class="reveal"><img src="assets/entrance.jpg" alt="Floral entrance and signage" loading="lazy" width="900" height="753"><figcaption>Entrance</figcaption></figure>
-      <figure class="reveal"><img src="assets/display.jpg" alt="Curated garment display zone" loading="lazy" width="900" height="770"><figcaption>Display zones</figcaption></figure>
-      <figure class="reveal"><img src="assets/lounge.jpg" alt="Lounge seating area" loading="lazy" width="900" height="960"><figcaption>Lounge</figcaption></figure>
-      <figure class="reveal"><img src="assets/racks.jpg" alt="Curated racks of festive wear" loading="lazy" width="1000" height="844"><figcaption>Curated racks</figcaption></figure>
-      <figure class="reveal"><img src="assets/mirrors.jpg" alt="Trial and mirror area" loading="lazy" width="700" height="850"><figcaption>Trial &amp; styling</figcaption></figure>
-      <figure class="reveal"><img src="assets/looks.jpg" alt="Festive occasionwear looks" loading="lazy" width="1400" height="1050"><figcaption>The edit</figcaption></figure>
+      <figure class="plate plate--tall reveal">
+        <img src="assets/entrance.jpg" alt="Floral entrance and signage" loading="lazy" width="900" height="753">
+        <figcaption>Entrance</figcaption>
+      </figure>
+      <figure class="plate plate--wide reveal">
+        <img src="assets/display.jpg" alt="Curated garment display zone" loading="lazy" width="900" height="770">
+        <figcaption>Display zones</figcaption>
+      </figure>
+      <figure class="plate reveal">
+        <img src="assets/lounge.jpg" alt="Lounge seating area" loading="lazy" width="900" height="960">
+        <figcaption>Lounge</figcaption>
+      </figure>
+      <figure class="plate reveal">
+        <img src="assets/racks.jpg" alt="Curated racks of festive wear" loading="lazy" width="1000" height="844">
+        <figcaption>Curated racks</figcaption>
+      </figure>
+      <figure class="plate reveal">
+        <img src="assets/mirrors.jpg" alt="Trial and mirror area" loading="lazy" width="700" height="850">
+        <figcaption>Trial &amp; styling</figcaption>
+      </figure>
+      <figure class="plate plate--full reveal">
+        <img src="assets/looks.jpg" alt="Festive occasionwear looks" loading="lazy" width="1400" height="1050">
+        <figcaption>The edit</figcaption>
+      </figure>
     </div>
 
     <p class="pull reveal">Each designer enters the same world &mdash; but keeps a distinct point of view.</p>
@@ -115,73 +145,87 @@
 <!-- ─────────────── CUSTOMER ─────────────── -->
 <section class="section section--sand" id="customer">
   <div class="wrap">
-    <p class="eyebrow reveal">Who we are curating for</p>
-    <h2 class="reveal">She dresses for the feeling &mdash; not only the occasion.</h2>
-    <p class="sub reveal">
-      The edit is built around distinct style energies, so very different labels can coexist
-      without competing for the same aesthetic.
-    </p>
-    <div class="rule rule--left reveal"></div>
 
-    <div class="cards cards--4">
-      <article class="card reveal">
-        <h3>The Modern Traditionalist</h3>
+    <div class="lead reveal">
+      <p class="eyebrow">Who we are curating for</p>
+      <h2>She dresses for the feeling &mdash;<br class="br-wide"> not only the occasion.</h2>
+      <p class="sub">
+        The edit is built around distinct style energies, so very different labels can coexist
+        without competing for the same aesthetic.
+      </p>
+    </div>
+
+    <div class="traits">
+      <article class="trait reveal">
+        <span class="trait__num">01</span>
+        <h3>The Modern<br class="br-wide"> Traditionalist</h3>
         <p>Indian craft and festive richness &mdash; in silhouettes that feel current and wearable.</p>
       </article>
-      <article class="card reveal">
-        <h3>The Quiet-Luxury Seeker</h3>
+      <article class="trait reveal">
+        <span class="trait__num">02</span>
+        <h3>The Quiet-Luxury<br class="br-wide"> Seeker</h3>
         <p>Notices fabric, finish and proportion before logos. Understated pieces that still feel special.</p>
       </article>
-      <article class="card reveal">
-        <h3>The Statement Dresser</h3>
+      <article class="trait reveal">
+        <span class="trait__num">03</span>
+        <h3>The Statement<br class="br-wide"> Dresser</h3>
         <p>Enjoys colour, drama and a strong silhouette &mdash; and wants the room to remember the look.</p>
       </article>
-      <article class="card reveal">
-        <h3>The Festive Collector</h3>
+      <article class="trait reveal">
+        <span class="trait__num">04</span>
+        <h3>The Festive<br class="br-wide"> Collector</h3>
         <p>Dresses for many celebrations and values a wardrobe with moods, not one repetitive formula.</p>
       </article>
     </div>
+
   </div>
 </section>
 
 <!-- ─────────────── DESIGNERS ─────────────── -->
 <section class="section section--cream" id="designers">
   <div class="wrap">
-    <p class="eyebrow reveal">Founding designer partnership</p>
-    <h2 class="reveal">Help define the first chapter.</h2>
-    <p class="sub reveal">
-      We are selecting a limited group of labels whose point of view adds something distinct
-      to the first GODAMBA edit.
-    </p>
-    <div class="rule rule--left reveal"></div>
 
-    <div class="cards cards--3">
-      <article class="card card--num reveal"><span>01</span><h3>Market entry without permanence</h3><p>Meet a new city and a new customer without committing to a store, a lease or a long-term retail presence.</p></article>
-      <article class="card card--num reveal"><span>02</span><h3>Curated presentation</h3><p>Your collection is presented inside one premium visual world &mdash; considered display, lighting, mirrors and trial support.</p></article>
-      <article class="card card--num reveal"><span>03</span><h3>Direct customer intelligence</h3><p>Your team hears questions, objections, sizing needs and preferences straight from shoppers.</p></article>
-      <article class="card card--num reveal"><span>04</span><h3>Founding-partner visibility</h3><p>The inaugural edition gives selected labels a distinct role in shaping how GODAMBA is first experienced.</p></article>
-      <article class="card card--num reveal"><span>05</span><h3>Local event infrastructure</h3><p>We handle the venue, the environment, invitations, RSVPs, on-ground operations and event-day garment care.</p></article>
-      <article class="card card--num reveal"><span>06</span><h3>A tightly curated floor</h3><p>Never overcrowded. Space is designed around presentation, not density &mdash; so each label is actually seen.</p></article>
+    <div class="lead reveal">
+      <p class="eyebrow">Founding designer partnership</p>
+      <h2>Help define<br class="br-wide"> the first chapter.</h2>
+      <p class="sub">
+        We are selecting a limited group of labels whose point of view adds something distinct
+        to the first GODAMBA edit.
+      </p>
     </div>
 
-    <div class="cta-block reveal">
+    <div class="offers">
+      <article class="offer reveal"><span class="offer__num">01</span><div><h3>Market entry without permanence</h3><p>Meet a new city and a new customer without committing to a store, a lease or a long-term retail presence.</p></div></article>
+      <article class="offer reveal"><span class="offer__num">02</span><div><h3>Curated presentation</h3><p>Your collection is presented inside one premium visual world &mdash; considered display, lighting, mirrors and trial support.</p></div></article>
+      <article class="offer reveal"><span class="offer__num">03</span><div><h3>Direct customer intelligence</h3><p>Your team hears questions, objections, sizing needs and preferences straight from shoppers.</p></div></article>
+      <article class="offer reveal"><span class="offer__num">04</span><div><h3>Founding-partner visibility</h3><p>The inaugural edition gives selected labels a distinct role in shaping how GODAMBA is first experienced.</p></div></article>
+      <article class="offer reveal"><span class="offer__num">05</span><div><h3>Local event infrastructure</h3><p>We handle the venue, the environment, invitations, RSVPs, on-ground operations and event-day garment care.</p></div></article>
+      <article class="offer reveal"><span class="offer__num">06</span><div><h3>A tightly curated floor</h3><p>Never overcrowded. Space is designed around presentation, not density &mdash; so each label is actually seen.</p></div></article>
+    </div>
+
+    <div class="closing reveal">
+      <div class="rule"></div>
       <h3>Express your interest</h3>
       <p>Tell us about your label. We will be in touch personally.</p>
       <a class="btn btn--solid btn--lg" href="https://docs.google.com/forms/d/e/1FAIpQLScmgpsnw1XEseDRcHzGE6YCHivkWKdnS8LQYtxP4nRacNDCGg/viewform" target="_blank" rel="noopener">Designer enquiry</a>
     </div>
+
   </div>
 </section>
 
 <!-- ─────────────── INVITE ─────────────── -->
-<section class="section section--invite" id="invite">
-  <div class="wrap wrap--narrow">
-    <p class="eyebrow reveal">Invitation-led</p>
-    <h2 class="reveal">The first edition is by invitation.</h2>
-    <p class="sub reveal">
-      A limited guest list, so the experience stays unhurried. Leave your details
-      and we will send your invitation.
-    </p>
-    <a class="btn btn--gold btn--lg reveal" href="https://docs.google.com/forms/d/e/1FAIpQLScmgpsnw1XEseDRcHzGE6YCHivkWKdnS8LQYtxP4nRacNDCGg/viewform" target="_blank" rel="noopener">Request an invitation</a>
+<section class="section--invite" id="invite">
+  <div class="invite__frame">
+    <div class="invite__in reveal">
+      <p class="eyebrow">Invitation-led</p>
+      <h2>The first edition<br class="br-wide"> is by invitation.</h2>
+      <div class="rule"></div>
+      <p class="sub">
+        A limited guest list, so the experience stays unhurried. Leave your details
+        and we will send your invitation.
+      </p>
+      <a class="btn btn--gold btn--lg" href="https://docs.google.com/forms/d/e/1FAIpQLScmgpsnw1XEseDRcHzGE6YCHivkWKdnS8LQYtxP4nRacNDCGg/viewform" target="_blank" rel="noopener">Request an invitation</a>
+    </div>
   </div>
 </section>
 
@@ -191,9 +235,11 @@
     <div class="footer__plate">
       <img src="assets/logo.png" alt="GODAMBA" width="640" height="598" loading="lazy">
     </div>
-    <p class="footer__tag">The Festival Edit &nbsp;&middot;&nbsp; 16&ndash;18 October 2026 &nbsp;&middot;&nbsp; Bilaspur</p>
+    <p class="footer__tag">The Festival Edit <i></i> 16&ndash;18 October 2026 <i></i> Bilaspur</p>
     <p class="footer__note">Venue details shared with confirmed invitations.</p>
-    <p class="footer__url">godamba.in</p>
+    <div class="footer__foot">
+      <p class="footer__url">godamba.in</p>
+    </div>
   </div>
 </footer>
 
@@ -208,7 +254,7 @@
     entries.forEach(function (e) {
       if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
     });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+  }, { rootMargin: '0px 0px -10% 0px', threshold: 0.06 });
   els.forEach(function (el) { io.observe(el); });
 })();
 </script>
