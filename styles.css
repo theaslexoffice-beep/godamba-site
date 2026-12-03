@@ -196,23 +196,24 @@ strong { font-weight: 500; }
 .hero__image { position: relative; background: var(--cream-2); }
 .hero__img {
   position: absolute; inset: 0;
-  background:
-    radial-gradient(120% 90% at 72% 18%, color-mix(in srgb, var(--sand) 55%, transparent), transparent 62%),
-    radial-gradient(90% 80% at 18% 92%, color-mix(in srgb, var(--ink) 22%, transparent), transparent 58%),
-    repeating-linear-gradient(118deg,
-      color-mix(in srgb, var(--olive) 5%, transparent) 0 2px,
-      transparent 2px 13px),
-    linear-gradient(152deg, var(--cream-2), color-mix(in srgb, var(--terracotta) 26%, var(--cream-2)));
+  background-image:
+    linear-gradient(135deg, color-mix(in srgb, var(--ink) 12%, transparent), transparent 58%),
+    url('assets/room-twin.jpg');
+  background-size: cover;
+  /* Pulled left so both beds stay in frame on the tall desktop panel. */
+  background-position: 34% center;
 }
-/* Placeholder caption — delete this rule once real photographs are in. */
+@media (max-width: 900px) { .hero__img { background-position: center; } }
+/* Indicative-image note — delete this rule once the real flats are photographed. */
 .hero__img::after {
-  content: 'Photograph to follow';
-  position: absolute; left: 50%; bottom: 2.2rem; transform: translateX(-50%);
-  font-size: .6rem; letter-spacing: .3em; text-transform: uppercase;
-  color: color-mix(in srgb, var(--ink) 46%, transparent);
-  border: 1px solid var(--hair-gold); padding: .5rem .9rem;
-  background: color-mix(in srgb, var(--cream-hi) 72%, transparent);
-  white-space: nowrap;
+  content: 'Indicative — photographs of the actual rooms to follow';
+  position: absolute; left: 50%; bottom: 1.6rem; transform: translateX(-50%);
+  font-size: .57rem; letter-spacing: .18em; text-transform: uppercase;
+  color: color-mix(in srgb, var(--ink) 62%, transparent);
+  border: 1px solid var(--hair-gold); padding: .45rem .85rem;
+  background: color-mix(in srgb, var(--cream-hi) 88%, transparent);
+  white-space: nowrap; max-width: calc(100% - 2rem);
+  overflow: hidden; text-overflow: ellipsis;
 }
 .hero__image::after {
   content: ''; position: absolute; inset: 0;
@@ -244,22 +245,29 @@ strong { font-weight: 500; }
   position: relative;
   border: 1px solid var(--hair);
   min-height: 190px; border-radius: var(--r);
-  background:
-    radial-gradient(100% 80% at 30% 20%, color-mix(in srgb, var(--sand) 42%, transparent), transparent 60%),
-    repeating-linear-gradient(118deg,
-      color-mix(in srgb, var(--olive) 5%, transparent) 0 2px,
-      transparent 2px 13px),
-    linear-gradient(160deg, var(--cream-2), color-mix(in srgb, var(--cream-hi) 70%, var(--sand)));
-}
-/* Placeholder label — delete once real photographs are in. */
-.frame::after {
-  content: attr(aria-label);
-  position: absolute; inset: auto .9rem .9rem .9rem;
-  font-size: .58rem; letter-spacing: .22em; text-transform: uppercase;
-  color: color-mix(in srgb, var(--ink) 44%, transparent);
-  line-height: 1.5;
+  background-color: var(--cream-2);
+  background-size: cover; background-position: center;
+  overflow: hidden;
 }
 .frame--tall { grid-row: span 2; min-height: 400px; }
+
+/* Rooms section */
+#rooms .frame--tall { background-image: url('assets/room-detail.jpg'); }
+#rooms .frame:not(.frame--tall) { background-image: url('assets/bath.jpg'); }
+/* Location section */
+#place .frame--tall { background-image: url('assets/room-wide.jpg'); }
+#place .frame:not(.frame--tall) { background-image: url('assets/bath-detail.jpg'); }
+
+/* Indicative note on the first frame of each pair. Delete with the hero rule
+   once the real flats are photographed. */
+.frame--tall::after {
+  content: 'Indicative';
+  position: absolute; left: .7rem; bottom: .7rem;
+  font-size: .55rem; letter-spacing: .2em; text-transform: uppercase;
+  color: color-mix(in srgb, var(--ink) 70%, transparent);
+  background: color-mix(in srgb, var(--cream-hi) 88%, transparent);
+  border: 1px solid var(--hair-gold); padding: .3rem .6rem;
+}
 @media (max-width: 900px) {
   .split { grid-template-columns: 1fr; }
   .split--flip .split__text { order: 0; }
