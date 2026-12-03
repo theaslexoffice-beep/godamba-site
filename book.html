@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check dates — Godamba Serviced Residence</title>
+<meta name="description" content="Check availability and book a bedroom or a whole apartment at Godamba Serviced Residence, Bilaspur.">
+<meta name="theme-color" content="#24361E">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/favicon.png" sizes="any">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="book.css">
+</head>
+<body class="bookpage">
+
+<nav class="nav">
+  <a class="nav__brand" href="index.html">GODAMBA<span>Serviced Residence</span></a>
+  <div class="nav__links"><a href="index.html">Back to site</a></div>
+</nav>
+
+<main class="bk">
+  <header class="bk__head">
+    <p class="eyebrow">Booking</p>
+    <h1>Check dates.</h1>
+    <div class="rule rule--left"></div>
+    <p class="lede">Pick your dates, see the full price, pay by UPI. You&rsquo;ll get a door code on WhatsApp.</p>
+  </header>
+
+  <!-- progress -->
+  <ol class="bk__prog" aria-label="Booking steps">
+    <li data-s="1" class="on">Dates</li>
+    <li data-s="2">Your details</li>
+    <li data-s="3">Pay</li>
+    <li data-s="4">Confirmed</li>
+  </ol>
+
+  <!-- ───────────── STEP 1 ───────────── -->
+  <section class="bk__step on" id="step1">
+    <div class="bk__grid">
+      <div class="fld">
+        <label for="checkin">Arriving</label>
+        <input type="date" id="checkin" required>
+      </div>
+      <div class="fld">
+        <label for="checkout">Leaving</label>
+        <input type="date" id="checkout" required>
+      </div>
+    </div>
+
+    <fieldset class="opts">
+      <legend>What do you need?</legend>
+      <label class="opt">
+        <input type="radio" name="unit" value="room" checked>
+        <span class="opt__b">
+          <span class="opt__t">One bedroom</span>
+          <span class="opt__d">Private lockable room for 2 &middot; shared kitchen &amp; living room</span>
+          <span class="opt__p">&#8377;1,000 <small>/ night</small></span>
+        </span>
+      </label>
+      <label class="opt">
+        <input type="radio" name="unit" value="flat">
+        <span class="opt__b">
+          <span class="opt__t">Whole apartment</span>
+          <span class="opt__d">3 bedrooms, 2 bathrooms, private kitchen &middot; up to 6 guests</span>
+          <span class="opt__p">&#8377;2,700 <small>/ night</small></span>
+        </span>
+      </label>
+      <label class="opt">
+        <input type="radio" name="unit" value="long">
+        <span class="opt__b">
+          <span class="opt__t">Long stay</span>
+          <span class="opt__d">28 nights or more, per bedroom &middot; we&rsquo;ll confirm by message</span>
+          <span class="opt__p">&#8377;24,000 <small>/ month</small></span>
+        </span>
+      </label>
+    </fieldset>
+
+    <div class="bk__grid">
+      <div class="fld">
+        <label for="rooms">How many bedrooms?</label>
+        <select id="rooms">
+          <option value="1" selected>1 bedroom</option>
+          <option value="2">2 bedrooms</option>
+          <option value="3">3 bedrooms</option>
+        </select>
+      </div>
+      <div class="fld">
+        <label for="guests">How many guests?</label>
+        <select id="guests">
+          <option value="1">1 guest</option>
+          <option value="2" selected>2 guests</option>
+          <option value="3">3 guests</option>
+          <option value="4">4 guests</option>
+          <option value="5">5 guests</option>
+          <option value="6">6 guests</option>
+        </select>
+      </div>
+    </div>
+
+    <p class="note" id="guestNote"></p>
+
+    <button class="btn btn--solid btn--full" id="goCheck" type="button">Check availability</button>
+    <p class="bk__msg" id="msg1" role="status"></p>
+  </section>
+
+  <!-- ───────────── STEP 2 ───────────── -->
+  <section class="bk__step" id="step2">
+    <div class="quote" id="quote2"></div>
+
+    <div class="bk__grid">
+      <div class="fld">
+        <label for="gname">Full name <em>of the person staying</em></label>
+        <input type="text" id="gname" autocomplete="name" required>
+      </div>
+      <div class="fld">
+        <label for="gphone">Mobile number <em>WhatsApp</em></label>
+        <input type="tel" id="gphone" inputmode="numeric" placeholder="10 digits" autocomplete="tel" required>
+      </div>
+    </div>
+    <div class="bk__grid">
+      <div class="fld">
+        <label for="gemail">Email <em>optional</em></label>
+        <input type="email" id="gemail" autocomplete="email">
+      </div>
+      <div class="fld">
+        <label for="gcity">Coming from</label>
+        <input type="text" id="gcity" placeholder="e.g. Raipur">
+      </div>
+    </div>
+
+    <div class="fld">
+      <label for="gpurpose">Reason for the visit <em>helps us put you in the right room</em></label>
+      <select id="gpurpose">
+        <option value="">Prefer not to say</option>
+        <option>High Court matter — party / litigant</option>
+        <option>High Court — advocate</option>
+        <option>Booking for a client or witness</option>
+        <option>College / school / exam</option>
+        <option>Business or site visit</option>
+        <option>Family / personal</option>
+      </select>
+    </div>
+
+    <div class="fld">
+      <label for="gnotes">Anything we should know? <em>optional</em></label>
+      <textarea id="gnotes" rows="3" placeholder="Late arrival, ground floor needed, early breakfast, etc."></textarea>
+    </div>
+
+    <label class="chk">
+      <input type="checkbox" id="gagree">
+      <span>I understand one government photo ID is required for the lead guest, and I accept the <a href="#terms">booking terms</a>.</span>
+    </label>
+
+    <div class="bk__row">
+      <button class="btn btn--ghost" id="back2" type="button">Back</button>
+      <button class="btn btn--solid" id="goPay" type="button">Continue to payment</button>
+    </div>
+    <p class="bk__msg" id="msg2" role="status"></p>
+  </section>
+
+  <!-- ───────────── STEP 3 ───────────── -->
+  <section class="bk__step" id="step3">
+    <div class="quote" id="quote3"></div>
+
+    <div class="pay">
+      <div class="pay__qr">
+        <img id="upiQr" alt="UPI payment QR code" width="220" height="220">
+        <p class="pay__hint">Scan with any UPI app</p>
+      </div>
+      <div class="pay__body">
+        <h3>Pay &#8377;<span id="payAmt">0</span> to hold your booking</h3>
+        <p>
+          Scan the QR, or <a id="upiLink" href="#">tap here to open your UPI app</a> on a phone.
+          Pay the exact amount, then enter the 12-digit UPI reference number below so we can match it.
+        </p>
+        <p class="pay__id">Booking reference <strong id="bkRef">—</strong></p>
+
+        <div class="fld">
+          <label for="utr">UPI reference number (UTR)</label>
+          <input type="text" id="utr" inputmode="numeric" maxlength="22" placeholder="12-digit number from your payment app">
+        </div>
+
+        <div class="bk__row">
+          <button class="btn btn--ghost" id="back3" type="button">Back</button>
+          <button class="btn btn--gold" id="goDone" type="button">I&rsquo;ve paid — confirm</button>
+        </div>
+        <p class="bk__msg" id="msg3" role="status"></p>
+        <p class="fineprint">
+          Your room is held for 30 minutes while you pay. If the payment doesn&rsquo;t match we&rsquo;ll
+          message you before cancelling, never after.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── STEP 4 ───────────── -->
+  <section class="bk__step" id="step4">
+    <div class="done">
+      <div class="done__mark" aria-hidden="true">&#10003;</div>
+      <h2>You&rsquo;re booked.</h2>
+      <div class="rule rule--center"></div>
+      <p class="intro center" id="doneText"></p>
+      <div class="quote" id="quote4"></div>
+      <p class="fineprint center">
+        We&rsquo;ll send the address, a map pin and your door code on WhatsApp once the
+        payment is matched &mdash; usually within the hour, and always before you arrive.
+        Keep your booking reference handy.
+      </p>
+      <a class="btn btn--solid" href="index.html">Back to the site</a>
+    </div>
+  </section>
+
+  <!-- terms -->
+  <section class="terms" id="terms">
+    <h3>Booking terms, in short</h3>
+    <ul>
+      <li>Check in from 1&nbsp;pm. Check out by 11&nbsp;am. Ask us if you need longer &mdash; we usually say yes.</li>
+      <li>Cancel more than 48 hours before arrival for a full refund. Inside 48 hours we keep one night.</li>
+      <li><strong>If your matter is adjourned, we move your dates free of charge.</strong> Tell us as soon as you know.</li>
+      <li>One government photo ID for the lead guest. We are required to keep a record; we store it securely and never share it.</li>
+      <li>Two guests to a bedroom. An extra mattress is &#8377;250 a night, arranged in advance.</li>
+      <li>No smoking indoors. Please keep things quiet between 10&nbsp;pm and 7&nbsp;am &mdash; it is a family building.</li>
+      <li>Bookings are taken only through this website or our QR code. We do not accept cash at the door.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <p class="foot__brand">GODAMBA</p>
+      <p class="foot__sub">Serviced Residence &middot; Bilaspur, Chhattisgarh</p>
+    </div>
+    <p class="foot__legal">&copy; 2026 Godamba Serviced Residence.</p>
+  </div>
+</footer>
+
+<script src="book.js"></script>
+</body>
+</html>
